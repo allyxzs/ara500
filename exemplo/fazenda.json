@@ -1,0 +1,131 @@
+{
+  "nome": "Fazenda Boa Esperança (exemplo)",
+  "talhoes": [
+    {
+      "nome": "Talhão do Rio",
+      "cultura": "Soja",
+      "area_ha": 42.0,
+      "plantio": "2026-10-20",
+      "colheita_prevista": "2027-02-18",
+      "meta_custo_ha": 3800
+    },
+    {
+      "nome": "Talhão da Estrada",
+      "cultura": "Milho safrinha",
+      "area_ha": 28.5,
+      "plantio": "2026-10-28",
+      "colheita_prevista": "2027-03-05",
+      "meta_custo_ha": 3200
+    },
+    {
+      "nome": "Horta da Sede",
+      "cultura": "Hortaliças",
+      "area_ha": 1.2,
+      "plantio": "2026-11-10",
+      "colheita_prevista": "2026-12-20",
+      "meta_custo_ha": 9000
+    }
+  ],
+  "insumos": [
+    {
+      "data": "2026-10-18",
+      "talhao": "Talhão do Rio",
+      "item": "Semente de soja RR",
+      "quantidade": 42,
+      "unidade": "saca",
+      "custo_total": 31500
+    },
+    {
+      "data": "2026-10-19",
+      "talhao": "Talhão do Rio",
+      "item": "Adubo 04-14-08",
+      "quantidade": 12.6,
+      "unidade": "t",
+      "custo_total": 44100
+    },
+    {
+      "data": "2026-11-05",
+      "talhao": "Talhão do Rio",
+      "item": "Herbicida pós-emergente",
+      "quantidade": 84,
+      "unidade": "L",
+      "custo_total": 10080
+    },
+    {
+      "data": "2026-10-26",
+      "talhao": "Talhão da Estrada",
+      "item": "Semente de milho híbrido",
+      "quantidade": 28.5,
+      "unidade": "saca",
+      "custo_total": 25650
+    },
+    {
+      "data": "2026-10-27",
+      "talhao": "Talhão da Estrada",
+      "item": "Adubo 20-05-20",
+      "quantidade": 8.55,
+      "unidade": "t",
+      "custo_total": 25650
+    },
+    {
+      "data": "2026-11-08",
+      "talhao": "Horta da Sede",
+      "item": "Mudas de alface e tomate",
+      "quantidade": 6000,
+      "unidade": "muda",
+      "custo_total": 4200
+    },
+    {
+      "data": "2026-11-12",
+      "talhao": "Horta da Sede",
+      "item": "Esterco curtido",
+      "quantidade": 3,
+      "unidade": "t",
+      "custo_total": 1800
+    }
+  ],
+  "clima": [
+    {
+      "data": "2026-10-21",
+      "chuva_mm": 18.0,
+      "temp_min": 19,
+      "temp_max": 31
+    },
+    {
+      "data": "2026-10-29",
+      "chuva_mm": 12.5,
+      "temp_min": 18,
+      "temp_max": 30
+    },
+    {
+      "data": "2026-11-03",
+      "chuva_mm": 25.0,
+      "temp_min": 20,
+      "temp_max": 29
+    },
+    {
+      "data": "2026-11-11",
+      "chuva_mm": 8.0,
+      "temp_min": 21,
+      "temp_max": 33
+    },
+    {
+      "data": "2026-11-19",
+      "chuva_mm": 0.0,
+      "temp_min": 22,
+      "temp_max": 36
+    },
+    {
+      "data": "2026-11-27",
+      "chuva_mm": 31.5,
+      "temp_min": 19,
+      "temp_max": 28
+    },
+    {
+      "data": "2026-12-02",
+      "chuva_mm": 0.0,
+      "temp_min": 23,
+      "temp_max": 35
+    }
+  ]
+}
