@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f7f0dc"/>
+<text x="40" y="48" font-family="Georgia, serif" font-size="26" fill="#3d2c14">ARA 500 · Agro &amp; Campo</text>
+<text x="40" y="76" font-family="Georgia, serif" font-size="15" fill="#6b5320">Chuva registrada por mês (mm) e custo de insumos por hectare (R$/ha) — fazenda de exemplo</text>
+<rect x="50.0" y="251.2" width="102.0" height="108.8" fill="#4a7fa5"/>
+<text x="101.0" y="243.2" font-family="Georgia, serif" font-size="14" fill="#2c4a63" text-anchor="middle">30.5</text>
+<text x="101.0" y="382" font-family="Georgia, serif" font-size="13" fill="#3d2c14" text-anchor="middle">2026-10</text>
+<rect x="170.0" y="130.0" width="102.0" height="230.0" fill="#4a7fa5"/>
+<text x="221.0" y="122.0" font-family="Georgia, serif" font-size="14" fill="#2c4a63" text-anchor="middle">64.5</text>
+<text x="221.0" y="382" font-family="Georgia, serif" font-size="13" fill="#3d2c14" text-anchor="middle">2026-11</text>
+<rect x="290.0" y="360.0" width="102.0" height="0.0" fill="#4a7fa5"/>
+<text x="341.0" y="352.0" font-family="Georgia, serif" font-size="14" fill="#2c4a63" text-anchor="middle">0.0</text>
+<text x="341.0" y="382" font-family="Georgia, serif" font-size="13" fill="#3d2c14" text-anchor="middle">2026-12</text>
+<line x1="40" y1="360" x2="420" y2="360" stroke="#3d2c14" stroke-width="2"/>
+<rect x="460.0" y="266.2" width="92.0" height="93.8" fill="#5d8a3c"/>
+<text x="506.0" y="258.2" font-family="Georgia, serif" font-size="13" fill="#38551f" text-anchor="middle">2040</text>
+<text x="506.0" y="382" font-family="Georgia, serif" font-size="12" fill="#3d2c14" text-anchor="middle">do Rio</text>
+<rect x="570.0" y="277.2" width="92.0" height="82.8" fill="#5d8a3c"/>
+<text x="616.0" y="269.2" font-family="Georgia, serif" font-size="13" fill="#38551f" text-anchor="middle">1800</text>
+<text x="616.0" y="382" font-family="Georgia, serif" font-size="12" fill="#3d2c14" text-anchor="middle">da Estrada</text>
+<rect x="680.0" y="130.0" width="92.0" height="230.0" fill="#5d8a3c"/>
+<text x="726.0" y="122.0" font-family="Georgia, serif" font-size="13" fill="#38551f" text-anchor="middle">5000</text>
+<text x="726.0" y="382" font-family="Georgia, serif" font-size="12" fill="#3d2c14" text-anchor="middle">Horta Sede</text>
+<line x1="450" y1="360" x2="800" y2="360" stroke="#3d2c14" stroke-width="2"/>
+<text x="40" y="430" font-family="Georgia, serif" font-size="13" fill="#6b5320">Referência da demo: 2026-12-15 · clima apenas registrado pelo usuário, sem previsão externa</text>
+</svg>
